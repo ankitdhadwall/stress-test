@@ -1,0 +1,144 @@
+{
+  "mysql": [
+    {
+      "time": "2025-08-12T06:18:23.337Z",
+      "threads_connected": "5"
+    },
+    {
+      "time": "2025-08-12T06:18:24.337Z",
+      "threads_connected": "4"
+    },
+    {
+      "time": "2025-08-12T06:18:25.330Z",
+      "threads_connected": "4"
+    },
+    {
+      "time": "2025-08-12T06:18:26.573Z",
+      "threads_connected": "5"
+    },
+    {
+      "time": "2025-08-12T06:18:27.349Z",
+      "threads_connected": "5"
+    },
+    {
+      "time": "2025-08-12T06:18:28.329Z",
+      "threads_connected": "6"
+    },
+    {
+      "time": "2025-08-12T06:18:29.350Z",
+      "threads_connected": "5"
+    },
+    {
+      "time": "2025-08-12T06:18:30.337Z",
+      "threads_connected": "5"
+    },
+    {
+      "time": "2025-08-12T06:18:31.336Z",
+      "threads_connected": "4"
+    },
+    {
+      "time": "2025-08-12T06:18:32.340Z",
+      "threads_connected": "3"
+    }
+  ],
+  "redis": [
+    {
+      "time": "2025-08-12T06:18:23.365Z",
+      "connected_clients": 35
+    },
+    {
+      "time": "2025-08-12T06:18:24.393Z",
+      "connected_clients": 35
+    },
+    {
+      "time": "2025-08-12T06:18:25.371Z",
+      "connected_clients": 35
+    },
+    {
+      "time": "2025-08-12T06:18:26.578Z",
+      "connected_clients": 35
+    },
+    {
+      "time": "2025-08-12T06:18:27.378Z",
+      "connected_clients": 35
+    },
+    {
+      "time": "2025-08-12T06:18:28.377Z",
+      "connected_clients": 35
+    },
+    {
+      "time": "2025-08-12T06:18:29.377Z",
+      "connected_clients": 35
+    },
+    {
+      "time": "2025-08-12T06:18:30.377Z",
+      "connected_clients": 34
+    },
+    {
+      "time": "2025-08-12T06:18:31.388Z",
+      "connected_clients": 34
+    },
+    {
+      "time": "2025-08-12T06:18:32.378Z",
+      "connected_clients": 34
+    }
+  ],
+  "system": [
+    {
+      "time": "2025-08-12T06:18:22.024Z",
+      "cpu_load": "15.27",
+      "memory_used_gb": "2.62"
+    },
+    {
+      "time": "2025-08-12T06:18:23.026Z",
+      "cpu_load": "22.71",
+      "memory_used_gb": "2.85"
+    },
+    {
+      "time": "2025-08-12T06:18:24.023Z",
+      "cpu_load": "30.56",
+      "memory_used_gb": "2.61"
+    },
+    {
+      "time": "2025-08-12T06:18:25.018Z",
+      "cpu_load": "24.77",
+      "memory_used_gb": "2.62"
+    },
+    {
+      "time": "2025-08-12T06:18:26.023Z",
+      "cpu_load": "25.25",
+      "memory_used_gb": "2.73"
+    },
+    {
+      "time": "2025-08-12T06:18:27.022Z",
+      "cpu_load": "21.61",
+      "memory_used_gb": "2.87"
+    },
+    {
+      "time": "2025-08-12T06:18:28.030Z",
+      "cpu_load": "18.28",
+      "memory_used_gb": "2.56"
+    },
+    {
+      "time": "2025-08-12T06:18:29.030Z",
+      "cpu_load": "20.18",
+      "memory_used_gb": "2.63"
+    },
+    {
+      "time": "2025-08-12T06:18:30.031Z",
+      "cpu_load": "17.96",
+      "memory_used_gb": "3.05"
+    },
+    {
+      "time": "2025-08-12T06:18:31.027Z",
+      "cpu_load": "18.30",
+      "memory_used_gb": "2.88"
+    },
+    {
+      "time": "2025-08-12T06:18:32.021Z",
+      "cpu_load": "19.00",
+      "memory_used_gb": "2.57"
+    }
+  ],
+  "k6": "\n         /\\      Grafana   /‾‾/  \n    /\\  /  \\     |\\  __   /  /   \n   /  \\/    \\    | |/ /  /   ‾‾\\ \n  /          \\   |   (  |  (‾)  |\n / __________ \\  |_|\\_\\  \\_____/ \n\n     execution: local\n        script: k6/stress-test.js\n        output: -\n\n     scenarios: (100.00%) 1 scenario, 10 max VUs, 40s max duration (incl. graceful stop):\n              * default: 10 looping VUs for 10s (gracefulStop: 30s)\n\n\nrunning (01.0s), 10/10 VUs, 0 complete and 0 interrupted iterations\ndefault   [  10% ] 10 VUs  01.0s/10s\n\nrunning (02.0s), 10/10 VUs, 0 complete and 0 interrupted iterations\ndefault   [  20% ] 10 VUs  02.0s/10s\n\nrunning (02.5s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  25% ] 10 VUs  02.5s/10s\n\nrunning (02.6s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  26% ] 10 VUs  02.6s/10s\n\nrunning (02.6s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  26% ] 10 VUs  02.6s/10s\n\nrunning (02.6s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  26% ] 10 VUs  02.6s/10s\n\nrunning (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  29% ] 10 VUs  02.9s/10s\n\nrunning (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  29% ] 10 VUs  02.9s/10s\n\nrunning (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  29% ] 10 VUs  02.9s/10s\n\nrunning (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  29% ] 10 VUs  02.9s/10s\n\nrunning (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  29% ] 10 VUs  02.9s/10s\n\nrunning (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  29% ] 10 VUs  02.9s/10s\n\nrunning (03.0s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  30% ] 10 VUs  03.0s/10s\n\nrunning (03.0s), 10/10 VUs, 10 complete and 0 interrupted iterations\ndefault   [  30% ] 10 VUs  03.0s/10s\n\nrunning (04.0s), 10/10 VUs, 20 complete and 0 interrupted iterations\ndefault   [  40% ] 10 VUs  04.0s/10s\n\nrunning (05.0s), 10/10 VUs, 30 complete and 0 interrupted iterations\ndefault   [  50% ] 10 VUs  05.0s/10s\n\nrunning (06.0s), 10/10 VUs, 30 complete and 0 interrupted iterations\ndefault   [  60% ] 10 VUs  06.0s/10s\n\nrunning (07.0s), 10/10 VUs, 40 complete and 0 interrupted iterations\ndefault   [  70% ] 10 VUs  07.0s/10s\n\nrunning (08.0s), 10/10 VUs, 50 complete and 0 interrupted iterations\ndefault   [  80% ] 10 VUs  08.0s/10s\n\nrunning (09.0s), 10/10 VUs, 60 complete and 0 interrupted iterations\ndefault   [  90% ] 10 VUs  09.0s/10s\n\nrunning (10.0s), 10/10 VUs, 60 complete and 0 interrupted iterations\ndefault   [ 100% ] 10 VUs  10.0s/10s\n\n\n  █ TOTAL RESULTS \n\n    HTTP\n    http_req_duration......................: avg=367.09ms min=332.75ms med=362.89ms max=435.15ms p(90)=397.24ms p(95)=403.24ms\n    http_req_failed........................: 100.00% 70 out of 70\n    http_reqs..............................: 70      6.770591/s\n\n    EXECUTION\n    iteration_duration.....................: avg=1.46s    min=1.33s    med=1.36s    max=2.09s    p(90)=2.07s    p(95)=2.08s   \n    iterations.............................: 70      6.770591/s\n    vus....................................: 10      min=10       max=10\n    vus_max................................: 10      min=10       max=10\n\n    NETWORK\n    data_received..........................: 120 kB  12 kB/s\n    data_sent..............................: 8.3 kB  799 B/s\n\n\n\n\nrunning (10.3s), 00/10 VUs, 70 complete and 0 interrupted iterations\ndefault ✓ [ 100% ] 10 VUs  10s\n"
+}

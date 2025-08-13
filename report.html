@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Load Test Report</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    h1 { color: #2c3e50; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Load Test Report</h1>
+  <h2>k6 Output</h2>
+  <pre>
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: k6/stress-test.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10 max VUs, 40s max duration (incl. graceful stop):
+              * default: 10 looping VUs for 10s (gracefulStop: 30s)
+
+
+running (01.0s), 10/10 VUs, 0 complete and 0 interrupted iterations
+default   [  10% ] 10 VUs  01.0s/10s
+
+running (02.0s), 10/10 VUs, 0 complete and 0 interrupted iterations
+default   [  20% ] 10 VUs  02.0s/10s
+
+running (02.5s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  25% ] 10 VUs  02.5s/10s
+
+running (02.6s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  26% ] 10 VUs  02.6s/10s
+
+running (02.6s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  26% ] 10 VUs  02.6s/10s
+
+running (02.6s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  26% ] 10 VUs  02.6s/10s
+
+running (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  29% ] 10 VUs  02.9s/10s
+
+running (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  29% ] 10 VUs  02.9s/10s
+
+running (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  29% ] 10 VUs  02.9s/10s
+
+running (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  29% ] 10 VUs  02.9s/10s
+
+running (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  29% ] 10 VUs  02.9s/10s
+
+running (02.9s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  29% ] 10 VUs  02.9s/10s
+
+running (03.0s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  30% ] 10 VUs  03.0s/10s
+
+running (03.0s), 10/10 VUs, 10 complete and 0 interrupted iterations
+default   [  30% ] 10 VUs  03.0s/10s
+
+running (04.0s), 10/10 VUs, 20 complete and 0 interrupted iterations
+default   [  40% ] 10 VUs  04.0s/10s
+
+running (05.0s), 10/10 VUs, 30 complete and 0 interrupted iterations
+default   [  50% ] 10 VUs  05.0s/10s
+
+running (06.0s), 10/10 VUs, 30 complete and 0 interrupted iterations
+default   [  60% ] 10 VUs  06.0s/10s
+
+running (07.0s), 10/10 VUs, 40 complete and 0 interrupted iterations
+default   [  70% ] 10 VUs  07.0s/10s
+
+running (08.0s), 10/10 VUs, 50 complete and 0 interrupted iterations
+default   [  80% ] 10 VUs  08.0s/10s
+
+running (09.0s), 10/10 VUs, 60 complete and 0 interrupted iterations
+default   [  90% ] 10 VUs  09.0s/10s
+
+running (10.0s), 10/10 VUs, 60 complete and 0 interrupted iterations
+default   [ 100% ] 10 VUs  10.0s/10s
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration......................: avg=367.09ms min=332.75ms med=362.89ms max=435.15ms p(90)=397.24ms p(95)=403.24ms
+    http_req_failed........................: 100.00% 70 out of 70
+    http_reqs..............................: 70      6.770591/s
+
+    EXECUTION
+    iteration_duration.....................: avg=1.46s    min=1.33s    med=1.36s    max=2.09s    p(90)=2.07s    p(95)=2.08s   
+    iterations.............................: 70      6.770591/s
+    vus....................................: 10      min=10       max=10
+    vus_max................................: 10      min=10       max=10
+
+    NETWORK
+    data_received..........................: 120 kB  12 kB/s
+    data_sent..............................: 8.3 kB  799 B/s
+
+
+
+
+running (10.3s), 00/10 VUs, 70 complete and 0 interrupted iterations
+default ✓ [ 100% ] 10 VUs  10s
+</pre>
+  <h2>MySQL Metrics</h2>
+  <pre>[
+  {
+    "time": "2025-08-12T06:18:23.337Z",
+    "threads_connected": "5"
+  },
+  {
+    "time": "2025-08-12T06:18:24.337Z",
+    "threads_connected": "4"
+  },
+  {
+    "time": "2025-08-12T06:18:25.330Z",
+    "threads_connected": "4"
+  },
+  {
+    "time": "2025-08-12T06:18:26.573Z",
+    "threads_connected": "5"
+  },
+  {
+    "time": "2025-08-12T06:18:27.349Z",
+    "threads_connected": "5"
+  },
+  {
+    "time": "2025-08-12T06:18:28.329Z",
+    "threads_connected": "6"
+  },
+  {
+    "time": "2025-08-12T06:18:29.350Z",
+    "threads_connected": "5"
+  },
+  {
+    "time": "2025-08-12T06:18:30.337Z",
+    "threads_connected": "5"
+  },
+  {
+    "time": "2025-08-12T06:18:31.336Z",
+    "threads_connected": "4"
+  },
+  {
+    "time": "2025-08-12T06:18:32.340Z",
+    "threads_connected": "3"
+  }
+]</pre>
+  <h2>Redis Metrics</h2>
+  <pre>[
+  {
+    "time": "2025-08-12T06:18:23.365Z",
+    "connected_clients": 35
+  },
+  {
+    "time": "2025-08-12T06:18:24.393Z",
+    "connected_clients": 35
+  },
+  {
+    "time": "2025-08-12T06:18:25.371Z",
+    "connected_clients": 35
+  },
+  {
+    "time": "2025-08-12T06:18:26.578Z",
+    "connected_clients": 35
+  },
+  {
+    "time": "2025-08-12T06:18:27.378Z",
+    "connected_clients": 35
+  },
+  {
+    "time": "2025-08-12T06:18:28.377Z",
+    "connected_clients": 35
+  },
+  {
+    "time": "2025-08-12T06:18:29.377Z",
+    "connected_clients": 35
+  },
+  {
+    "time": "2025-08-12T06:18:30.377Z",
+    "connected_clients": 34
+  },
+  {
+    "time": "2025-08-12T06:18:31.388Z",
+    "connected_clients": 34
+  },
+  {
+    "time": "2025-08-12T06:18:32.378Z",
+    "connected_clients": 34
+  }
+]</pre>
+  <h2>System Metrics</h2>
+  <pre>[
+  {
+    "time": "2025-08-12T06:18:22.024Z",
+    "cpu_load": "15.27",
+    "memory_used_gb": "2.62"
+  },
+  {
+    "time": "2025-08-12T06:18:23.026Z",
+    "cpu_load": "22.71",
+    "memory_used_gb": "2.85"
+  },
+  {
+    "time": "2025-08-12T06:18:24.023Z",
+    "cpu_load": "30.56",
+    "memory_used_gb": "2.61"
+  },
+  {
+    "time": "2025-08-12T06:18:25.018Z",
+    "cpu_load": "24.77",
+    "memory_used_gb": "2.62"
+  },
+  {
+    "time": "2025-08-12T06:18:26.023Z",
+    "cpu_load": "25.25",
+    "memory_used_gb": "2.73"
+  },
+  {
+    "time": "2025-08-12T06:18:27.022Z",
+    "cpu_load": "21.61",
+    "memory_used_gb": "2.87"
+  },
+  {
+    "time": "2025-08-12T06:18:28.030Z",
+    "cpu_load": "18.28",
+    "memory_used_gb": "2.56"
+  },
+  {
+    "time": "2025-08-12T06:18:29.030Z",
+    "cpu_load": "20.18",
+    "memory_used_gb": "2.63"
+  },
+  {
+    "time": "2025-08-12T06:18:30.031Z",
+    "cpu_load": "17.96",
+    "memory_used_gb": "3.05"
+  },
+  {
+    "time": "2025-08-12T06:18:31.027Z",
+    "cpu_load": "18.30",
+    "memory_used_gb": "2.88"
+  },
+  {
+    "time": "2025-08-12T06:18:32.021Z",
+    "cpu_load": "19.00",
+    "memory_used_gb": "2.57"
+  }
+]</pre>
+</body>
+</html>

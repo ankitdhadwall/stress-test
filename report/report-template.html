@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Load Test Report</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    h1 { color: #2c3e50; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Load Test Report</h1>
+  <h2>k6 Output</h2>
+  <pre>{{K6_OUTPUT}}</pre>
+  <h2>MySQL Metrics</h2>
+  <pre>{{MYSQL_METRICS}}</pre>
+  <h2>Redis Metrics</h2>
+  <pre>{{REDIS_METRICS}}</pre>
+  <h2>System Metrics</h2>
+  <pre>{{SYSTEM_METRICS}}</pre>
+</body>
+</html>
